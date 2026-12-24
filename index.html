@@ -39,6 +39,8 @@
       section:first-of-type p:last-child { grid-column: 2; grid-row: 3; }
     }
     @media (max-width: 30rem) { body { font-size: 1.1rem; } h1 { font-size: 2.1rem; } main { padding: 2rem 1.25rem 4rem; } }
+    footer { border-top: 2px solid #000; margin-top: 3rem; padding-top: 1rem; font-size: .9rem; }
+    footer button { font: inherit; color: #000; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
   </style>
 </head>
 <body>
@@ -47,9 +49,9 @@
       <div class="top">
         <h1>Krzysztof Z. Jankowski</h1>
       <nav aria-label="Links">
-        <a href="cv.pdf" target="_blank" rel="noopener">CV</a>
+        <a href="cv.pdf" data-goatcounter-click="cv-download" target="_blank" rel="noopener">CV</a>
         <a href="https://scholar.google.com/citations?user=dOL4e9oAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="mailto:krzysztofzjankowski@gmail.com">Email</a>
+        <a href="mailto:krzysztofzjankowski@gmail.com" target="_top">Email</a>
       </nav>
       </div>
       <p>Krzysztof Z. Jankowski is a social theorist and ethnographer. He studied sociology and human geography at the University of Otago before completing an MPhil in Sociology at the University of Hong Kong, where his ethnography of the nightlife district Lan Kwai Fong examined mobility, identity and place. His PhD at the University of Glasgow turned to precarious work in London’s contingent economy, and became the basis for <cite>The Pragmatics of Precarious Work</cite>. He then joined The Hong Kong Polytechnic University as Research Assistant Professor in Sociology. Across this path, his work has moved between the sociology of work and urban sociology, developing rhythmanalysis and accounts of precarity that connect everyday practice to the structures of late modernity.</p>
@@ -113,6 +115,24 @@
         <p>Mobilities</p>
       </article>
     </section>
+    <footer>
+      <p>This site counts visits with GoatCounter, without cookies, to help improve it. <button type="button" id="opt-out">Do not count my visits</button></p>
+    </footer>
   </main>
+  <script>
+    (function () {
+      var button = document.getElementById("opt-out");
+      function off() { try { return localStorage.getItem("skipgc") === "t"; } catch (e) { return false; } }
+      function label() { button.textContent = off() ? "Visits are not being counted. Count them again" : "Do not count my visits"; }
+      button.addEventListener("click", function () {
+        try { off() ? localStorage.removeItem("skipgc") : localStorage.setItem("skipgc", "t"); label(); }
+        catch (e) { button.textContent = "Your browser blocked this setting"; }
+      });
+      label();
+    })();
+  </script>
+  <script data-goatcounter="https://kzjankowski.goatcounter.com/count"
+          data-goatcounter-settings='{"allow_frame": true}'
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
