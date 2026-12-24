@@ -40,7 +40,6 @@
     }
     @media (max-width: 30rem) { body { font-size: 1.1rem; } h1 { font-size: 2.1rem; } main { padding: 2rem 1.25rem 4rem; } }
     footer { border-top: 2px solid #000; margin-top: 3rem; padding-top: 1rem; font-size: .9rem; }
-    footer button { font: inherit; color: #000; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
   </style>
 </head>
 <body>
@@ -116,21 +115,9 @@
       </article>
     </section>
     <footer>
-      <p>This site counts visits with GoatCounter, without cookies, to help improve it. <button type="button" id="opt-out">Do not count my visits</button></p>
+      <p>This site counts visits with GoatCounter, without cookies, to help improve it.</p>
     </footer>
   </main>
-  <script>
-    (function () {
-      var button = document.getElementById("opt-out");
-      function off() { try { return localStorage.getItem("skipgc") === "t"; } catch (e) { return false; } }
-      function label() { button.textContent = off() ? "Visits are not being counted. Count them again" : "Do not count my visits"; }
-      button.addEventListener("click", function () {
-        try { off() ? localStorage.removeItem("skipgc") : localStorage.setItem("skipgc", "t"); label(); }
-        catch (e) { button.textContent = "Your browser blocked this setting"; }
-      });
-      label();
-    })();
-  </script>
   <script data-goatcounter="https://kzjankowski.goatcounter.com/count"
           data-goatcounter-settings='{"allow_frame": true}'
           async src="//gc.zgo.at/count.js"></script>
