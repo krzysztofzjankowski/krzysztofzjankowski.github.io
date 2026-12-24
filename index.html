@@ -56,9 +56,7 @@
     article { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; min-height: 0; padding: 1.5rem .75rem; border: 0; border-top: 1px solid #000; }
     article .when { font-size: .9rem; padding-top: .45rem; }
     article h3 { font-size: clamp(1.35rem, 3.6vw, 2.15rem); line-height: 1.15; letter-spacing: -.01em; margin: 0 0 .5rem; }
-    article .kw { margin: .75rem 0 0; opacity: 0; transition: opacity .2s; }
-    article:hover .kw, article:focus-within .kw { opacity: 1; }
-    @media (hover: none) { article .kw { opacity: 1; } }
+    article .kw { margin: .75rem 0 0; }
     @media (max-width: 34rem) { article { grid-template-columns: 1fr; gap: .25rem; } article .when { padding: 0; } }
     /* To give an entry a picture: <article class="bg" style="--bg: url(picture.jpg)"> */
     article.bg { isolation: isolate; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.8); }
