@@ -20,7 +20,9 @@
     img { display: block; width: 100%; max-width: 17rem; height: auto; margin: 1.5rem 0; border: 1px solid #000; }
     a { color: #000; text-underline-offset: .2em; }
     a:hover, a:focus-visible { background: #000; color: #fff; }
-    nav { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin-top: 1.75rem; font-weight: 700; }
+    .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; margin-bottom: 1.5rem; }
+    .top h1 { margin: 0; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; padding: .6rem 1.25rem; border: 2px solid #000; font-weight: 700; }
     @media (min-width: 48rem) {
       section:first-of-type { display: grid; grid-template-columns: 17rem 1fr; grid-template-rows: auto auto 1fr; column-gap: 2.5rem; align-items: start; }
       section:first-of-type h2 { grid-column: 2; grid-row: 1; }
@@ -34,13 +36,15 @@
 <body>
   <main>
     <header>
-      <h1>Krzysztof Z. Jankowski</h1>
-      <p>Krzysztof Z. Jankowski is a social theorist and ethnographer. He studied sociology and human geography at the University of Otago before completing an MPhil in Sociology at the University of Hong Kong, where his ethnography of the nightlife district Lan Kwai Fong examined mobility, identity and place. His PhD at the University of Glasgow turned to precarious work in London’s contingent economy, and became the basis for <cite>The Pragmatics of Precarious Work</cite>. He then joined The Hong Kong Polytechnic University as Research Assistant Professor in Sociology. Across this path, his work has moved between the sociology of work and urban sociology, developing rhythmanalysis and accounts of precarity that connect everyday practice to the structures of late modernity.</p>
+      <div class="top">
+        <h1>Krzysztof Z. Jankowski</h1>
       <nav aria-label="Links">
         <a href="cv.pdf" target="_blank" rel="noopener">CV</a>
         <a href="https://scholar.google.com/citations?user=dOL4e9oAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
         <a href="mailto:krzysztofzjankowski@gmail.com">Email</a>
       </nav>
+      </div>
+      <p>Krzysztof Z. Jankowski is a social theorist and ethnographer. He studied sociology and human geography at the University of Otago before completing an MPhil in Sociology at the University of Hong Kong, where his ethnography of the nightlife district Lan Kwai Fong examined mobility, identity and place. His PhD at the University of Glasgow turned to precarious work in London’s contingent economy, and became the basis for <cite>The Pragmatics of Precarious Work</cite>. He then joined The Hong Kong Polytechnic University as Research Assistant Professor in Sociology. Across this path, his work has moved between the sociology of work and urban sociology, developing rhythmanalysis and accounts of precarity that connect everyday practice to the structures of late modernity.</p>
     </header>
 
     <section>
