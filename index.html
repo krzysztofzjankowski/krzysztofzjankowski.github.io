@@ -24,8 +24,19 @@
     h2 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 1.25rem; }
     h3 { font-size: 1.3rem; line-height: 1.35; margin: 0; }
     section { border-top: 2px solid #000; margin-top: 3rem; padding-top: 2.5rem; }
-    article { margin-bottom: 1.75rem; }
-    article p { margin: .2rem 0 0; font-style: italic; }
+    .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; }
+    article { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem; min-height: 11rem; padding: 1.25rem; border: 2px solid #000; }
+    article h3 { font-size: 1.2rem; }
+    article h3 a { text-decoration: none; }
+    article h3 a::after { content: ""; position: absolute; inset: 0; }
+    article h3 a:hover, article h3 a:focus-visible { background: none; color: inherit; }
+    article p { margin: 0; font-size: 1rem; line-height: 1.4; font-style: italic; }
+    .group { margin: 2.5rem 0 1.25rem; }
+    h2 + .group { margin-top: 0; }
+    .year { font-style: normal; white-space: nowrap; }
+    .kw { display: flex; flex-wrap: wrap; gap: .35rem; list-style: none; margin: 0 0 .75rem; padding: 0; font-size: .85rem; line-height: 1.3; }
+    .kw li { border: 1px solid currentColor; padding: .1rem .45rem; }
+    article:hover, article:focus-within { background: #000; color: #fff; }
     img { display: block; width: 100%; max-width: 17rem; height: auto; margin: 1.5rem 0; border: 1px solid #000; }
     a { color: #000; text-underline-offset: .2em; }
     a:hover, a:focus-visible { background: #000; color: #fff; }
@@ -64,55 +75,110 @@
     </section>
 
     <section>
-      <h2>Articles and Book Chapters</h2>
+      <h2>Research Publications</h2>
+      <h3 class="group">Precarity and Economic Sociology</h3>
+      <div class="tiles">
       <article>
         <h3><a href="https://doi.org/10.1177/08969205261503229" target="_blank" rel="noopener">A Kind of Stability: Working and Living Through the Contingency of Flexible Work</a></h3>
-        <p>Critical Sociology</p>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Surfing work</li><li>Flexibility</li><li>Getting by</li></ul>
+        <p>Critical Sociology <span class="year">&middot; 2026</span></p>
+        </div>
       </article>
       <article>
-        <h3><a href="https://www.tandfonline.com/doi/abs/10.1080/03906701.2026.2754798" target="_blank" rel="noopener">Extending and Nuancing the Concept: Putting Minor Theoretical Contributions to Work in Social Theory</a></h3>
-        <p>International Review of Sociology</p>
-      </article>
-      <article>
-        <h3><a href="https://doi.org/10.1080/02723638.2026.2696296" target="_blank" rel="noopener">Urban Density Meets Rhythmanalysis: Theorising Lived Density in the City</a></h3>
-        <p>Urban Geography, with Tilman Schwarze</p>
+        <h3><a href="https://www.routledge.com/The-Pragmatics-of-Precarious-Work-Security-and-Vulnerability-in-the-Pandemic-Economy/Jankowski/p/book/9781032851464" target="_blank" rel="noopener">The Pragmatics of Precarious Work: Security and Vulnerability in the Pandemic Economy</a></h3>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Security and vulnerability</li><li>Chaining jobs</li><li>Pandemic economy</li></ul>
+        <p>Book, Routledge <span class="year">&middot; 2025</span></p>
+        </div>
       </article>
       <article>
         <h3><a href="https://doi.org/10.1111/soc4.70130" target="_blank" rel="noopener">Everyday Life Within Precarious Working Conditions: A Conceptual Home for the Practical, Subjective and Emotional Actions of Precariousness</a></h3>
-        <p>Sociology Compass</p>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Practical action</li><li>Felt insecurity</li><li>Coping</li></ul>
+        <p>Sociology Compass <span class="year">&middot; 2025</span></p>
+        </div>
       </article>
       <article>
         <h3><a href="https://doi.org/10.1111/1468-4446.13125" target="_blank" rel="noopener">Positioning Precarity: The Contingent Nature of Precarious Work in Structure and Practice</a></h3>
-        <p>The British Journal of Sociology</p>
-      </article>
-      <article>
-        <h3><a href="https://doi.org/10.1080/02723638.2024.2334175" target="_blank" rel="noopener">Rhythms, Dressage and Pacemaking in South Side Chicago: Examining the Construction Site of the Obama Presidential Center</a></h3>
-        <p>Urban Geography, with Tilman Schwarze</p>
-      </article>
-      <article>
-        <h3><a href="https://www.jstor.org/stable/jj.40271708" target="_blank" rel="noopener">Lefebvrian Rhythmanalysis Is the Most Accessible and Concrete Relational Ontology</a></h3>
-        <p>The Anthem Companion to Henri Lefebvre</p>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Precarity landscape</li><li>Balancing vulnerability</li><li>First, only, best job</li></ul>
+        <p>The British Journal of Sociology <span class="year">&middot; 2024</span></p>
+        </div>
       </article>
       <article>
         <h3><a href="https://doi.org/10.1108/S0277-283320230000035008" target="_blank" rel="noopener">Feeling Precarious in Ethnographic Research Methods and in Personal Circumstances: Ideal Types and Real World Complexity</a></h3>
-        <p>Research in the Sociology of Work</p>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Fieldwork and life</li><li>Ideal types</li><li>Felt precarity</li></ul>
+        <p>Research in the Sociology of Work <span class="year">&middot; 2023</span></p>
+        </div>
+      </article>
+      </div>
+      <h3 class="group">Social Theory</h3>
+      <div class="tiles">
+      <article>
+        <h3><a href="https://www.tandfonline.com/doi/abs/10.1080/03906701.2026.2754798" target="_blank" rel="noopener">Extending and Nuancing the Concept: Putting Minor Theoretical Contributions to Work in Social Theory</a></h3>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Small contributions</li><li>Concepts at work</li><li>Theory-building</li></ul>
+        <p>International Review of Sociology <span class="year">&middot; 2026</span></p>
+        </div>
       </article>
       <article>
+        <h3><a href="https://www.jstor.org/stable/jj.40271708" target="_blank" rel="noopener">Lefebvrian Rhythmanalysis Is the Most Accessible and Concrete Relational Ontology</a></h3>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Relational ontology</li><li>Concrete rhythm</li><li>Lefebvre</li></ul>
+        <p>The Anthem Companion to Henri Lefebvre <span class="year">&middot; 2025</span></p>
+        </div>
+      </article>
+      </div>
+      <h3 class="group">Urban Sociology</h3>
+      <div class="tiles">
+      <article>
+        <h3><a href="https://doi.org/10.1080/02723638.2026.2696296" target="_blank" rel="noopener">Urban Density Meets Rhythmanalysis: Theorising Lived Density in the City</a></h3>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Lived density</li><li>City rhythms</li><li>Everyday crowding</li></ul>
+        <p>Urban Geography, with Tilman Schwarze <span class="year">&middot; 2026</span></p>
+        </div>
+      </article>
+      <article>
+        <h3><a href="https://doi.org/10.1080/02723638.2024.2334175" target="_blank" rel="noopener">Rhythms, Dressage and Pacemaking in South Side Chicago: Examining the Construction Site of the Obama Presidential Center</a></h3>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Dressage</li><li>Pacemakers</li><li>Building site</li></ul>
+        <p>Urban Geography, with Tilman Schwarze <span class="year">&middot; 2024</span></p>
+        </div>
+      </article>
+      </div>
+      <h3 class="group">Global Mobilities</h3>
+      <div class="tiles">
+      <article>
         <h3><a href="https://doi.org/10.1080/21622671.2021.2013306" target="_blank" rel="noopener">Negotiating the Global–Urban: Consumer Flows in Two Hong Kong Retail Sites</a></h3>
-        <p>Territory, Politics, Governance</p>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Mall and flea market</li><li>Global flows</li><li>Territory</li></ul>
+        <p>Territory, Politics, Governance <span class="year">&middot; 2022</span></p>
+        </div>
       </article>
       <article>
         <h3><a href="https://doi.org/10.1177/0038026120935375" target="_blank" rel="noopener">Unfamiliar Rhythms and the Micro-Politics of Late-Modernity: An Ethnography of Global Hong Kong</a></h3>
-        <p>The Sociological Review</p>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Lan Kwai Fong</li><li>Out of place</li><li>Invisible barriers</li></ul>
+        <p>The Sociological Review <span class="year">&middot; 2021</span></p>
+        </div>
       </article>
       <article>
         <h3><a href="https://doi.org/10.1002/psp.2170" target="_blank" rel="noopener">Negotiating Mobile Identity in the Global Nightscape</a></h3>
-        <p>Population, Space and Place</p>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Nightlife</li><li>Identity on the move</li><li>Global nightscape</li></ul>
+        <p>Population, Space and Place <span class="year">&middot; 2018</span></p>
+        </div>
       </article>
       <article>
         <h3><a href="https://doi.org/10.1080/17450101.2017.1403772" target="_blank" rel="noopener">The Middling Mobile: Finding Place in the Liquid City</a></h3>
-        <p>Mobilities</p>
+        <div class="foot">
+        <ul class="kw" aria-label="Keywords"><li>Liquid city</li><li>Rootedness</li><li>Moving on</li></ul>
+        <p>Mobilities <span class="year">&middot; 2018</span></p>
+        </div>
       </article>
+      </div>
     </section>
   </main>
   <script data-goatcounter="https://kzjankowski.goatcounter.com/count"
